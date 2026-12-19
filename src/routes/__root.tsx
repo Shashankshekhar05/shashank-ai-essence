@@ -112,6 +112,50 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Person",
+              name: "Shashank Shekhar",
+              jobTitle: "AI Engineer",
+              description:
+                "AI Engineer specializing in Hybrid RAG (Qdrant + BM25), LangGraph, FastAPI, Voice AI Agents, and production LLM systems.",
+              url: "https://shashank-ai-nine.vercel.app",
+              address: {
+                "@type": "PostalAddress",
+                addressLocality: "Noida",
+                addressRegion: "Uttar Pradesh",
+                addressCountry: "IN",
+              },
+              alumniOf: {
+                "@type": "CollegeOrUniversity",
+                name: "Chandigarh Group of Colleges",
+              },
+              worksFor: {
+                "@type": "Organization",
+                name: "Independent / Open to Work",
+              },
+              knowsAbout: [
+                "Generative AI",
+                "Large Language Models (LLM)",
+                "Hybrid RAG",
+                "Qdrant",
+                "BM25",
+                "LangGraph",
+                "LangChain",
+                "FastAPI",
+                "Voice AI",
+                "Python",
+              ],
+              sameAs: [
+                "https://github.com/Shashankshekhar05",
+                "https://www.linkedin.com/in/shashankshekhar05",
+              ],
+            }),
+          }}
+        />
       </head>
       <body>
         {children}
