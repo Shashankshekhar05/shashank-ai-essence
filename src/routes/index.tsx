@@ -30,23 +30,7 @@ export const Route = createFileRoute("/")({
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Person",
-          name: profile.name,
-          jobTitle: "AI Engineer",
-          email: `mailto:${profile.email}`,
-          url: profile.linkedin,
-          sameAs: [profile.github, profile.linkedin],
-          address: { "@type": "PostalAddress", addressLocality: "Chandigarh", addressCountry: "IN" },
-          worksFor: { "@type": "Organization", name: "Socomo Technologies Pvt. Ltd. / JungleWorks" },
-          alumniOf: { "@type": "CollegeOrUniversity", name: "Chandigarh Engineering College" },
-        }),
-      },
-    ],
+   
   }),
   component: Index,
 });
