@@ -1,1 +1,23 @@
+# Shashank Shekhar — AI Engineer
 
+> AI Engineer based in Noida, Uttar Pradesh, India (Ex-JungleWorks) specializing in production LLM systems, Hybrid RAG pipelines, Voice AI agents, and FastAPI backends.
+
+## Core Expertise
+- **Role:** AI Engineer / Forward Deployed Engineer
+- **Location:** Noida, Uttar Pradesh, India (Open to India on-site/remote & global remote)
+- **Primary Stack:** Python, FastAPI, LangChain, LangGraph, Hybrid RAG (Qdrant + BM25 + Reciprocal Rank Fusion), Redis (2-tier semantic caching), PostgreSQL, SQLAlchemy, Celery, Docker, AWS S3
+- **Voice AI & Telephony:** Ultravox, Bolna, Twilio, Plivo, Whisper STT, WebSockets, OAuth2 CRM sync (Zoho, HubSpot)
+
+## Experience
+- **Associate AI Engineer — JungleWorks (Socomo Technologies), Mohali, India:** Built a multi-tenant Voice AI dialer for high-volume outbound calling, integrated Ultravox and Bolna voice agents over WebSockets, validated LLM tool calls with Pydantic, implemented Twilio/Plivo call transfers with human handoff, and built Zoho/HubSpot OAuth2 sync pipelines.
+
+## Featured AI Projects
+- **Advisor.ai (TokenSaver RAG):** Full-stack Hybrid RAG document intelligence platform using Qdrant, BM25, Reciprocal Rank Fusion (RRF), local embeddings (`all-MiniLM-L6-v2`), 2-tier Redis semantic caching, FastAPI, Next.js 14, PostgreSQL, and Docker.
+- **AI Interview Pro:** Real-time voice interview and proctoring system with Whisper STT, automated speech loop, resume matching, and report generation.
+- **finance-ai-platform:** Enterprise RAG + SQL analytics platform with Role-Based Access Control (RBAC).
+- **VaaniDesk / Vernacular Hinglish Voice AI:** Voice AI receptionist prototype for Indian businesses handling Hindi/English calls and appointment booking.
+
+## Verified Profiles
+- Portfolio: https://shashank-ai-nine.vercel.app
+- GitHub: https://github.com/Shashankshekhar05
+- LinkedIn: https://www.linkedin.com/in/shashankshekhar05
